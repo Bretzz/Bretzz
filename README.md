@@ -8,8 +8,8 @@
 [![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus)](https://isocpp.org/)
 [![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Fastify](https://img.shields.io/badge/-Fastify-000000?logo=fastify)](https://www.fastify.io/)
-[![VueJS](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)](https://vuejs.org//)
-[![Golang](https://img.shields.io/badge/Go-00ADD8?logo=Go&logoColor=white&style=for-the-badge)](https://go.dev/)
+[![VueJS](https://img.shields.io/badge/-Vue.js-35495E?logo=vuedotjs&logoColor=4FC08D)](https://vuejs.org/)
+[![Golang](https://img.shields.io/badge/-Go-00ADD8?logo=Go&logoColor=white)](https://go.dev/)
 
 <!-- ### My Coding Stats
 
